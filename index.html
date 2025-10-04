@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TO DO LIST</title>
+
+  <!-- CSS External -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col items-center p-6">
+
+  <!-- HEADER -->
+  <h1 class="text-3xl font-bold mb-4">MY TO DO LIST SKUY</h1>
+
+  <!-- MAIN -->
+  <main class="w-full max-w-xl bg-black rounded-lg shadow p-6">
+    
+    <!-- FORM TO DO -->
+    <section>
+      <form id="todo-form" class="flex flex-col sm:flex-row gap-2">
+        <input type="text" id="todo-input" placeholder="Masukin To Do List..." required
+          class="flex-1 border rounded p-2 focus:outline-none focus:ring focus:border-blue-400" />
+        
+        <input type="date" id="todo-date" required
+          class="border rounded p-2 focus:outline-none focus:ring focus:border-blue-400" />
+        
+        <button type="submit"
+          class="bg-blue-500 hover:bg-blue-600 text-white rounded px-4 py-2">Tambah</button>
+      </form>
+    </section>
+
+    <!-- FILTER & SEARCH -->
+    <section class="flex justify-between items-center mt-4 gap-2">
+      <input type="text" id="search-input" placeholder="Cari tugas..."
+        class="flex-1 border rounded p-2 focus:outline-none focus:ring focus:border-blue-400" />
+      
+      <select id="filter-select"
+        class="border rounded p-2 focus:outline-none focus:ring focus:border-blue-400">
+        <option value="all">Semua</option>
+        <option value="today">Sekarang</option>
+        <option value="upcoming">Dikit lagi</option>
+        <option value="overdue">Terlambat lu</option>
+      </select>
+    </section>
+
+    <!-- LIST TODO -->
+    <section class="mt-6">
+      <ul id="todo-list" class="space-y-2"></ul>
+      <p id="empty-msg" class="text-center text-gray-500 mt-4">Belum ada To Do List, buat dulu ya...</p>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="mt-6 text-sm text-gray-600">
+    &copy;2025 Fadhil Hazza App
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script src="js/script.js"></script>
+</body>
+</html>
